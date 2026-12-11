@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At order three each edge still has a unique successor index. The conflicting double orientation that would occur at order two is outside the domain.",
+      "clause": "cycle_and_edge_colouring",
+      "conclusion": "The required implication holds separately for every such cycle and colouring. The common diagonal parameter in the next clause is the single vertex colour.",
+      "definitions": "The successor is addition by one modulo the order. The edge starting at a vertex means the unordered pair consisting of that vertex and its successor.",
+      "dependencies": "Relabel the vertices of any simple cycle in cyclic order. The resulting identification with residues transports edges, all colours, and the unordered coordinate pairs.",
+      "hypotheses": "The simple cycle convention gives order at least three. All vertices share one colour while edges may have any partition, independent of the vertex colour.",
+      "nonvacuity": "For every admitted order there is at least the constant edge labelling. Injective edge labellings are also admitted and unused labels impose no constraint.",
+      "quantifiers": "The order is universally quantified, followed by every labelling of the n edges. Each nonempty class of an arbitrary edge partition can be assigned a distinct label among n labels.",
+      "scope_and_credit": "This is the object domain of Davies and Marigliano’s Conjecture Four dot Two on page eleven, with the edge partition convention from page two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Order three has no off-diagonal nonedges, so the zero case is unused there. Zero is allowed for every parameter value and does not collapse the underlying edge partition.",
+      "clause": "matrix_space",
+      "conclusion": "The image is the full complex space of symmetric matrices with the common diagonal and the independent edge-class weights, with zeros at off-diagonal nonedges.",
+      "definitions": "The three entry cases are the diagonal, a cycle edge in either orientation, and an off-diagonal nonedge. They implement the colour basis of the paper’s notation.",
+      "dependencies": "Page two defines the space as a complex span of the colour matrices. Each matrix produced by the entry rule is a linear combination of exactly those basis matrices.",
+      "hypotheses": "The label rides on the successor edge in either orientation, so reversing indices preserves the value. The lower bound on the order prevents both edge branches applying.",
+      "nonvacuity": "Taking all weights zero and the diagonal one gives the identity, while setting one used weight to one and all others and the diagonal to zero produces its colour matrix.",
+      "quantifiers": "Both the edge weight function and the shared diagonal value later range over all complex choices. The weight of each used edge label can vary independently.",
+      "scope_and_credit": "The colour space is Davies and Marigliano’s page-two definition under the single vertex colour assumption of Conjecture Four dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Singular parameter choices impose no test because they have no two-sided inverse. A separate symmetry hypothesis on the variable matrix would be redundant.",
+      "clause": "reciprocal_and_ideal_vanishing",
+      "conclusion": "Vanishing of the linear polynomial on every such inverse is equivalent to vanishing on the Zariski closure of the inverse family, hence to membership in the stated ideal.",
+      "definitions": "The two product identities say precisely that the test matrix is the inverse of the colour matrix. Taking a transpose shows the inverse of a symmetric invertible matrix is symmetric.",
+      "dependencies": "This uses the page-two definition of the reciprocal variety, uniqueness and transpose compatibility of the inverse, and the defining property of Zariski closure.",
+      "hypotheses": "Only invertible colour matrices have a witness. The zero set of the tested polynomial is Zariski closed in the symmetric ambient space.",
+      "nonvacuity": "The identity is an admissible colour matrix for every colouring, with itself as inverse, so the inverse test domain is nonempty.",
+      "quantifiers": "The implication is tested for every choice of complex weights, every common diagonal, and every complex square matrix of the same order satisfying the inverse constraints.",
+      "scope_and_credit": "Davies and Marigliano’s reciprocal-ideal hypothesis in Conjecture Four dot Two is preserved without adding a restriction on the inverse family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Diagonal, edge and nonedge coordinates are included whenever present. Pairs that are merely reversals are excluded because they are one symmetric coordinate.",
+      "clause": "unordered_coordinates",
+      "conclusion": "The conclusion concerns the orbit of that entire unordered pair under one vertex permutation, using the same comparison predicate as the hypothesis.",
+      "definitions": "A single symmetric coordinate is represented by either ordering of its two indices. The disjunction compares both orderings and also applies to a diagonal coordinate.",
+      "dependencies": "Corollary Three dot Three on page seven describes the entrywise action on unordered pairs. Its count includes the diagonals, and the proof of Theorem Three dot Four treats nonedges.",
+      "hypotheses": "The only pair-level assumption is distinctness of the two coordinates. No distinctness is imposed between the two vertices of an individual pair.",
+      "nonvacuity": "Already at order three, a diagonal coordinate and an edge coordinate give distinct admissible pairs. In a larger cycle, nonedge pairs give additional coordinates.",
+      "quantifiers": "The four indices are universally quantified in the vertex set. The guard excludes equality of the two unordered coordinates, including equality after swapping the indices.",
+      "scope_and_credit": "This clause represents the coordinate space of the source, including diagonals, for the binomial question of Conjecture Four dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At distance zero the constant term of the inverse diagonal entry is one. At positive distance the leading coefficient has a common sign and counts shortest walks, even for antipodal pairs.",
+      "clause": "binomial_and_scalar",
+      "conclusion": "A vanishing binomial forces equal distances under this specialization. Equal-distance pairs of the uncoloured cycle are dihedrally equivalent, so their specialized inverse entries agree and are nonzero. Thus the coefficients coincide.",
+      "definitions": "The written difference of two scalar-weighted coordinates represents any homogeneous two-term linear form, since the second coefficient can absorb a minus sign.",
+      "dependencies": "The coefficient check uses the inverse power series at the identity and the cycle distance orbits described in the proof of Theorem Three dot Four. It is independent of the unknown coloured orbit implication.",
+      "hypotheses": "For the scalar comparison, specialize all edge weights to a shared variable and the diagonal to one. The formal series of the inverse has its first nonzero entry term at graph distance.",
+      "nonvacuity": "Every coordinate survives the uniform weight specialization as a nonzero rational function. Distinct coordinates can coincide under a symmetry, as adjacent edges in the uniformly coloured triangle do.",
+      "quantifiers": "Both coefficients range independently over the nonzero complex numbers, after the choice of two distinct symmetric coordinates and before the inverse parameters are quantified.",
+      "scope_and_credit": "Proposition Two dot Two gives coordinate differences. Scalar multiples express the same equations and the unrestricted two-term reading reduces to that normalization before the conjectural step.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality of weights at a single specialization does not allow a permutation to exchange distinct classes, since it must preserve entries for all complex assignments, including indicator choices.",
+      "clause": "colour_preserving_symmetries",
+      "conclusion": "Every preserving permutation is exactly an automorphism of the graph with its given edge classes and fixed vertex colour. Conversely, any such automorphism preserves all the colour matrices.",
+      "definitions": "Entry preservation for all parameter choices is the evaluated form of invariance under permutation conjugation of the coloured adjacency matrix.",
+      "dependencies": "Definition Two dot One uses conjugation by a permutation matrix. Evaluation on each individual colour basis matrix verifies the equivalent entrywise formulation in both directions.",
+      "hypotheses": "Independent choices of the weights detect each used colour class and distinguish any edge from a nonedge. A permutation automatically preserves the common vertex colour.",
+      "nonvacuity": "The identity always satisfies the entry condition. A uniform edge colouring also admits rotations and reflections, while the final clause still requires the witness to map the specified pair.",
+      "quantifiers": "The witness is a vertex permutation, with entry preservation quantified over every weight function, common diagonal value and pair of vertex positions.",
+      "scope_and_credit": "The notion is the colour-preserving symmetry of Davies and Marigliano, Definition Two dot One on page three, used by Conjecture Four dot Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A permutation can send either ordering to the target pair. A diagonal coordinate can only map to another diagonal, and preserving adjacency also retains edges and nonedges.",
+      "clause": "direction_and_induction",
+      "conclusion": "The consequents are equality of the coefficients and a preserving permutation mapping the two coordinates. This realizes the form as a nonzero scalar multiple of one induced difference.",
+      "definitions": "The final unordered-pair equality says that acting on both vertices with the same preserving permutation maps the first coordinate to the second.",
+      "dependencies": "Proposition Two dot Two and Corollary Three dot Three establish the reverse implication by conjugating inverses. The frozen implication is the direction posed in the conjecture.",
+      "hypotheses": "The implication starts with the binomial vanishing. Its antecedent includes both nonzero coefficients and distinct coordinate pairs, with exactly the source’s single vertex colour assumption.",
+      "nonvacuity": "The uniformly coloured triangle and two distinct edges give a genuine induced binomial: inversion preserves the rotational symmetry and equates their entries.",
+      "quantifiers": "For each binomial satisfying the inverse-vanishing condition, the existential quantifier chooses one permutation for its given two coordinates. A common witness for all relations is not required.",
+      "scope_and_credit": "This is the individual binomial claim of Conjecture Four dot Two. Question Four dot Three asks for the whole linear part and Conjecture Four dot Four compares orbit and spectrum counts.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "396081f5d7ec7a4818e41b8434344e128994c2251447545a2a87c61df54d78e3",
+  "repository": "lean4human/L4H-20261211-093932-8512-DaviesMariglianoColouredCycleBinomialSymmetryConjecture",
+  "reviewer_operation": "site-review-87TE9aepb_rExB-KA9Uhxn5d6eWI9QTWejDJmiDu_nU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and the Lean declaration account for every mathematical condition of Conjecture Four dot Two and the definitions needed to read it. The audited clauses cover the universally coloured cycle, the colour-matrix family, inversion and Zariski vanishing, the symmetric coordinate space, the two-term relation, the colour-preserving action, and the implication from vanishing to that action. The original authors report computations in small orders and pose the unrestricted statement separately. The neighbouring classification question and orbit and spectrum conjecture have different quantifiers and conclusions.",
+  "source_digest": "c7e9157636e4da7744961d9dd2461870dd94fcad07f8748ea219c6ecb773f613",
+  "target_id": "proposition"
+}
