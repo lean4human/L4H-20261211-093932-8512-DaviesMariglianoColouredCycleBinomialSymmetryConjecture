@@ -24,6 +24,30 @@
           "value": "该猜想询问，对任意边着色且顶点同色的圈图，倒数簇上的每个二项式线性关系能否由保色图自同构解释。"
         }
       },
+      "review": {
+        "boundary_cases": "The triangle is included and smaller orders are excluded. Diagonal pairs, both choices of pair orientation, and nonedge pairs are retained. Singular colour matrices supply no inverse test.",
+        "correspondence": {
+          "conclusion": "The coefficients coincide and a colour-preserving vertex permutation sends the first unordered pair to the second, making the form a nonzero scalar multiple of the induced coordinate difference.",
+          "correspondence": "Quantification over the two-sided inverses of every complex colour matrix is equivalent to testing vanishing on their Zariski closure. Universal invariance of matrix entries is equivalent to preserving the underlying graph and every edge colour.",
+          "definitions": "Use the simple graph, complex colour space and reciprocal variety of page two, permutation conjugation from Definition Two dot One, and the action on unordered coordinate pairs in Corollary Three dot Three.",
+          "hypotheses": "Every simple cycle order from three onward and every edge partition are included, with a common vertex colour. The two symmetric coordinates are distinct, the complex coefficients are nonzero, and the form vanishes on the reciprocal variety.",
+          "reviewer": "site-review-87TE9aepb_rExB-KA9Uhxn5d6eWI9QTWejDJmiDu_nU",
+          "scope": "The single conjecture concerns two-term linear forms on cycles with one vertex colour. The same page separately asks for all linear forms under arbitrary colourings and poses an orbit and spectrum conjecture about uncoloured circulant graphs.",
+          "source_statement": "Page eleven of the fifth arXiv version, Conjecture Four dot Two, asks whether every binomial linear form vanishing on the reciprocal variety of an edge-coloured cycle with all vertices of one colour is induced by symmetries."
+        },
+        "dependencies": "The correspondence relies on the named definitions of the paper, cycle labelling, elementary inverse identities and Zariski closure. Mathlib supplies the basic Lean types and matrix operations. The proof of the conjecture remains a separate obligation.",
+        "domains": "Natural orders starting at three encode the integer orders of simple cycles. Finite residues index the cycle, the complex numbers are the scalar domain, and the finite label set realizes every edge partition.",
+        "evidence": {
+          "audit_sha256": "3e206d56e4f4d298e189b039e131fc7b65a88551f2c8e124a301452298b7f655",
+          "owner_pull_request": 1,
+          "proposal_sha256": "396081f5d7ec7a4818e41b8434344e128994c2251447545a2a87c61df54d78e3"
+        },
+        "nonvacuity": "All colourings admit the identity matrix. Uniform edge weights give inverse entries that are nonzero rational functions at each coordinate, and the uniformly coloured triangle realizes actual symmetry-induced binomials.",
+        "preparer": "site-publication-b9b321ebd2a5583205d9f30f8edc6cd5e3fee499",
+        "reviewer": "site-review-87TE9aepb_rExB-KA9Uhxn5d6eWI9QTWejDJmiDu_nU",
+        "source_sha256": "c7e9157636e4da7744961d9dd2461870dd94fcad07f8748ea219c6ecb773f613",
+        "target_digest": "5354bb24ac24dccf02ac0e44c764e6a81456ebd703283632aebb362b21b5a5fb"
+      },
       "source": {
         "authors": [
           "Isobel Davies",
@@ -35,7 +59,7 @@
         "revision": "b9b321ebd2a5583205d9f30f8edc6cd5e3fee499",
         "sha256": "c7e9157636e4da7744961d9dd2461870dd94fcad07f8748ea219c6ecb773f613"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5354bb24ac24dccf02ac0e44c764e6a81456ebd703283632aebb362b21b5a5fb"
     }
   }
