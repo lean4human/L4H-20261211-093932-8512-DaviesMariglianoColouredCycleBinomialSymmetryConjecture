@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-093932-8512-DaviesMariglianoColouredCycleBinomialSymmetryConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 3$, give the simple undirected cycle $C_n$ any edge colouring and give all vertices one common colour. Let $L$ be its complex matrix space and $L^{-1}$ its reciprocal variety, defined below. The conjecture asserts that every binomial linear form in the vanishing ideal $I(L^{-1})$ is induced by a colour-preserving automorphism of the cycle.\n\nExplicitly, let $x_{ij}$ be the coordinate of a symmetric matrix at the unordered pair $\\{i,j\\}$. For any two distinct coordinate pairs $\\{i,j\\}$ and $\\{k,\\ell\\}$, with repeated vertices allowed within a pair, take any $a,b\\in\\mathbb C\\setminus\\{0\\}$. If $a x_{ij}-b x_{k\\ell}$ vanishes on $L^{-1}$, then $a=b$ and there is a colour-preserving automorphism $\\sigma$ with $\\{\\sigma(i),\\sigma(j)\\}=\\{k,\\ell\\}$. Thus the form is a nonzero scalar multiple of the coordinate difference induced by $\\sigma$. The coordinate pairs may be diagonals, edges or nonedges.",
+          "title": "The Davies–Marigliano conjecture on binomial relations for edge-coloured cycles",
+          "value": "The conjecture asks whether every binomial linear relation on the reciprocal variety of a cycle with arbitrary edge colours and one common vertex colour comes from a colour-preserving graph automorphism."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 3$，将简单无向圈图 $C_n$ 的边任意着色，并令所有顶点同色。设 $L$ 是下文定义的复矩阵空间，$L^{-1}$ 是其倒数簇。猜想断言，消失理想 $I(L^{-1})$ 中的每个二项式线性形式均由该圈图的某个保色自同构诱导。\n\n具体而言，对称矩阵的坐标 $x_{ij}$ 由无序顶点对 $\\{i,j\\}$ 标记，允许一对中的两个顶点相同。取任意两个不同的坐标对 $\\{i,j\\}$ 和 $\\{k,\\ell\\}$，以及任意 $a,b\\in\\mathbb C\\setminus\\{0\\}$。若 $a x_{ij}-b x_{k\\ell}$ 在 $L^{-1}$ 上恒为零，则 $a=b$，且存在保色自同构 $\\sigma$，使得 $\\{\\sigma(i),\\sigma(j)\\}=\\{k,\\ell\\}$。因此该线性形式是由 $\\sigma$ 诱导的坐标差的非零标量倍数。坐标对可对应于对角项、边或非边。",
+          "title": "戴维斯–马里利亚诺关于边着色圈图二项式关系的猜想",
+          "value": "该猜想询问，对任意边着色且顶点同色的圈图，倒数簇上的每个二项式线性关系能否由保色图自同构解释。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Isobel Davies",
+          "Orlando Marigliano"
+        ],
+        "locator": "Section Four, Conjecture Four dot Two, page eleven",
+        "path": "README.md",
+        "prior_credit": "Isobel Davies and Orlando Marigliano posed this conjecture in their paper on coloured graphical models and their symmetries.",
+        "revision": "b9b321ebd2a5583205d9f30f8edc6cd5e3fee499",
+        "sha256": "c7e9157636e4da7744961d9dd2461870dd94fcad07f8748ea219c6ecb773f613"
+      },
+      "state": "preparing",
+      "target_digest": "5354bb24ac24dccf02ac0e44c764e6a81456ebd703283632aebb362b21b5a5fb"
+    }
+  }
 }
